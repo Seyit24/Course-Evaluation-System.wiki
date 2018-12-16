@@ -1,0 +1,1 @@
+Im Rahmen unseres Projektes im Modul IoT (Internet of Things) an der Hochschule in Reutlingen, haben wir uns in der Projektgruppe dem Thema Course-Evaluation-System gewidmet. Das Ergebnis soll zum INhalt des Hackatons am Hermann-Hollerlith-Zentrum beitragen und ein Vorschlag zur Evaluierung eines Kurses geben.

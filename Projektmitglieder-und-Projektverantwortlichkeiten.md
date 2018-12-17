@@ -5,7 +5,7 @@ Simon Sturm (M. Sc. Wirtschaftsinformatik an der Hochschule Reutlingen)
 - Umsetzung des Service-Konzeptes
 - Verbindung und Tests der Dash-Buttons
 
-Benni (M. Sc. Wirtschaftsinformatik an der Hochschule Reutlingen)
+Benni Henn (M. Sc. Wirtschaftsinformatik an der Hochschule Reutlingen)
 - Projektorganisation
 - Umsetzung des Service-Konzeptes
 - Anbindung an Datenbank

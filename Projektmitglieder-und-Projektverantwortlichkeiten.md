@@ -5,17 +5,17 @@ Simon Sturm (M. Sc. Wirtschaftsinformatik an der Hochschule Reutlingen)
 - Umsetzung des Service-Konzeptes
 - Verbindung und Tests der Dash-Buttons
 
-Benni
+Benni (M. Sc. Wirtschaftsinformatik an der Hochschule Reutlingen)
 - Projektorganisation
 - Umsetzung des Service-Konzeptes
 - Anbindung an Datenbank
 
-Ahmed Medzedawi
+Ahmed Medzedawi (M. Sc. Services Computing an der Hochschule in Reutlingen)
 - Projektorganisation
 - Dokumentation und Erstellung von Business Model Canvas
 - Videoaufzeichnung
 
-Seyit Can
+Seyit Can (M. Sc. Services Computing an der Hochschule in Reutlingen)
 - Dokumentation der Anforderungen
 - Dokumentation der Umsetzung
 - Technische Beschreibung

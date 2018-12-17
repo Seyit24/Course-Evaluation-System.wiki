@@ -1,0 +1,4 @@
+Zur Präsentation und Vorstellung der gewonnen Informationen und Services im Living Lab des Hermann Hollerlith-Zentrums gibt es immer einen zweitägigen Hackaton, wo die Ergebnisse der einzelnen Projektgruppen vorgestellt werden. Das Living Lab ist eine Räumlichkeit am Hermann-Hollerlith-Zentrum, die für Testzwecke von IoT-Projekten verwendet wird. So findet auch in dem Raum Vorlesung statt.
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwirldDC-affAhUFEVAKHcWyCF8QjRx6BAgBEAU&url=https%3A%2F%2Fiot-hackathon.gitbook.io%2Fproject%2F&psig=AOvVaw1eLgaLvXxhpfSdkESleQxF&ust=1545173370209806)
+
+Das Ziel ist es somit an diesen Tagen einen Einblick in die Idee, die Umsetzung und das Ergebnis allen Interessenten zu bieten und das Projekt zu diesem Zeitpunkt zu präsentieren. Mit der Präsentation erfolgt auch Abschluss des Projektes.

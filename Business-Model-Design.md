@@ -43,9 +43,13 @@ Die Geschäftsmodell-Entwicklung erfolgt aufgrund des Value-Propositon-Designs u
 Wer unsere wichtigsten Partner sind.
 
 ### Key Activities
+Die wichtigsten Aktivitäten und Methoden zur Erreichung des gewünschten Ziels.
 
+### Key Resources
+Die wichtigsten Ressourcen wie Experten, Menscheneinsatz oder Patente, die zur Erreichung des gewünschten Ziels notwendig sind. 
 
 ### Value Proposition
+Entstehen aus unserem Value Proposition Canvas
 
 ### Customer Relationships
 Beschreiben wie wir Kunden erhalten und diese halten.
@@ -54,10 +58,11 @@ Beschreiben wie wir Kunden erhalten und diese halten.
 Wie erreiche ich den Kunden? Durch welche Verwendung verbindet sich der Kunde mit uns? Produkt-Kunden-Beziehung
 
 ### Customer Segments
-Wer sind unsere Kunden? Eingrenzung des Kundensegments
+Wer sind unsere Kunden? Das Kundensegment wird genauer beschrieben und eingegrenzt. Dies kann durch die Pains, Gains und Customer Jobs ausgelesen werden. 
 
 ### Cost Structure
 Auflistung aller Kosten durch Umsetzung des Projetktes (Fix und Variabel)
 
 ### Revenue Streams
 Wie die Erlöse erzielt werden.
+

@@ -1,10 +1,10 @@
 # Value Proposition Canvas
 
-In der Modellierung eines Value Proposition Canvas werden 2 unterschiedliche Szenarien betrachtet. Zum einen ist das Customer Segment wichtig, in dem die Pains, Gains und die Customer Jobs betrachtet werden. Zum Anderen wird das Value Proposition erstellt, in dem die Pain Relievers, Gain Creators und die Products and Services aufgelistet sind. Sobald beides erstellt wurde, werden die Verbindungen zwischen den beiden Szenarien erstellt und versucht, die Pains und Gains durch die Pain Relievers und Gain Creators abzudecken oder zu beheben.
+In der Modellierung eines Value Proposition Canvas werden 2 unterschiedliche Szenarien betrachtet. Zum einen ist das Customer Segment in dem die Pains, Gains und die Customer Jobs in einer Grafik zusammengestellt. Zum Anderen wird das Value Proposition erstellt, in dem die Pain Relievers, Gain Creators und die Products and Services aufgelistet sind. Sobald das Customer Segment und das Value Proposition erstellt sind, werden die Verbindungen zwischen den einzelenn Szenarien erstellt und versucht, die Pains und Gains durch die Pain Relievers und Gain Creators abzudecken oder zu beheben.
 
 ## Customer Segment
 
-Im Customer Segment haben die Felder folgende Bedeutung:
+Im Customer Segment sind folgende Felder vorhanden:
 
 ### Pains:
 Den Schmerz, den unser Kunde empfindet beim Erledigen einer Aufgabe. Genauso sind das auch Risiken die auftreten können beim Erledigen eines Jobs.
@@ -22,7 +22,7 @@ Es wird die Arbeit, die der Kunden versucht während der Arbeit oder im Leben zu
 ## Value Proposition
 
 ### Gain Creators:
-Es wird explizit das erzeugen des angegebenen Gewinns beschrieben. Somit wird hier die Zielerreichung genannt, die den gewünschten Vorteil für den Kunden erreicht.
+Es wird explizit das erzeugen des gewünschten Gewinns aus den Gains beschrieben. Somit wird hier die Zielerreichung genannt, die den gewünschten Vorteil für den Kunden erreicht.
 
 ### Pain Relievers:
 Die Pains sollen durch die Pain Relievers eliminiert oder reduziert werden, sodass die Kunden vor der Lösung der Aufgabe nicht gestört oder gehindert werden.
@@ -33,7 +33,7 @@ Der ausgewählte Prozess, in dem der Service umgesetzt wird.
 ---Grafik
 ---Beide Grafiken miteinander kombinieren, Pfeile dazu und hier gegenüberstellen.
 
-Aus der Gegenüberstellung zu erkennen, durch unsere App liegt vorallem der Fokus auf die Zeitersparnis, die Komfortabilität und zusätzlich auch auf den Aufwand der Auswertung. Das soll durch den Service im Hintergrund erzeugt werden und der Prozess für alle Beteiligten deutlich einfacher und im geringeren Umfang erstellt werden.
+Aus der Gegenüberstellung ist der Fokus, welche Probleme unsere Kunden wie behoben werden sollen und auch wie worin unser Hauptmerkmal der Verbesserung liegt. Durch unsere App liegt vorallem der Fokus auf Zeitersparnis, Komfortabilität und auf den Aufwand der Auswertung. Das soll durch den Service im Hintergrund erzeugt werden und der Prozess für alle Beteiligten deutlich einfacher und im geringeren Umfang erstellt werden.
 
 # Business Model Canvas
 
@@ -65,4 +65,3 @@ Auflistung aller Kosten durch Umsetzung des Projetktes (Fix und Variabel)
 
 ### Revenue Streams
 Wie die Erlöse erzielt werden.
-

@@ -6,8 +6,7 @@ Zur Entwicklung unseres Service Designs wurden die wichtigsten Entwurfsprinzipie
 Mit der Unsichtbarkeit ist die Arbeit des Dienstes oder der Technologie gemeint. Wie sehr arbeitete die TEchnologie im Hintergrund? Muss für die Anwendung des Services die Technologie seperat verwendet werden?
 So ist beim  Verwenden einer separaten GUI-Oberfläche die Unsichtbarkeit nicht gegeben.
 
-Bei unserem Dienst ist die GUI für den Benutzer nicht sichtbar. Er sieht keine weitere Maske, ist jedoch mit dem Klick auf den Button bewusst, was er soeben an den Service versendet hat. 
-Frage: Ist das dann Unsichtbar? 
+Bei unserem Dienst ist die GUI für den Benutzer nicht sichtbar. Er sieht keine weitere Maske, ist jedoch mit dem Klick auf den Button bewusst, was er soeben an den Service versendet hat. Der Nutzer muss dabei keine weitere Handlung durchführen. Des Weiteren kann der Professor die Ergebnisse sofort sehen. Somit ist der Dienst unsichtbar.
 
 ### Manueller Vorgang:
 Ist zu Verwendung des Services ein manueller Vorgang notwendig?

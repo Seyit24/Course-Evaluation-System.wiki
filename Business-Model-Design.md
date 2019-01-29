@@ -17,7 +17,8 @@ Schlagwort: "Kundengewinne"
 ### Customer Jobs:
 Es wird die Arbeit, die der Kunden versucht während der Arbeit oder im Leben zu erledigen. Somit können das die Jobs sein, die durch den Problemlösungsansatz behoben werden sollen. 
 
-## Grafik ##
+![customer segment](https://user-images.githubusercontent.com/44341107/51839902-d9aab800-230a-11e9-97b7-66227435b8ea.png)
+
 
 ## Value Proposition
 
@@ -30,8 +31,14 @@ Die Pains sollen durch die Pain Relievers eliminiert oder reduziert werden, soda
 ### Products and Services:
 Der ausgewählte Prozess, in dem der Service umgesetzt wird.
 
----Grafik
----Beide Grafiken miteinander kombinieren, Pfeile dazu und hier gegenüberstellen.
+![value proposition](https://user-images.githubusercontent.com/44341107/51839981-12e32800-230b-11e9-8fbd-d810fc3e28f5.png)
+
+
+Gegenüberstellung:
+
+![value proposition canvas](https://user-images.githubusercontent.com/44341107/51839961-02cb4880-230b-11e9-8700-2ec4a17fadb1.png)
+
+
 
 Aus der Gegenüberstellung ist der Fokus, welche Probleme unsere Kunden wie behoben werden sollen und auch wie worin unser Hauptmerkmal der Verbesserung liegt. Durch unsere App liegt vorallem der Fokus auf Zeitersparnis, Komfortabilität und auf den Aufwand der Auswertung. Das soll durch den Service im Hintergrund erzeugt werden und der Prozess für alle Beteiligten deutlich einfacher und im geringeren Umfang erstellt werden.
 

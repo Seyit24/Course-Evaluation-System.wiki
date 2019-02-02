@@ -11,6 +11,8 @@ Durch die Amazon Dash Buttons ist es möglich, durch Knopfdruck eine Information
 Prozess: Die Dash-Buttons werden dazu verwendet, um eine Bewertung abzugeben. So sind immer 2 Dash-Buttons für eine Frage notwendig. Der eine Dash-Button liefert als Wert "True" zurück und der andere als Wert "false" (Ein Prozess zur Verwendung und Fremdentzweckung des eigentlichen Sinnes von Dash-Buttons finden Sie hier: [Dash-Button hacken]).
 
 Die Dash-Buttons können durch einen Rasperry Pi konfiguriert werden. So wird durch einen Rasperry Pi die Verbindung des Dash-Buttons mit dem WLAN verändert, sodass beim Klick nicht die vorhergesehene Funktion erfüllt , sondern der codierte Wert versendet wird (Die Veränderung des Dash-Buttons durch den Rasperry Pi finden Sie hier: [Einsatz Rasperry Pi]).
+So werden den Rasberry-Pi die Daten eines Amazon-Dash-Buttons mitgeteilt:
+![Dash-Button Konfiguration](![button-code](https://user-images.githubusercontent.com/44341107/52163612-9ffbf780-26e4-11e9-9417-21067df33033.PNG))
 
 Sobald gestartet, wird der Wert in eine Google-Tabelle (Spreadsheet) geschrieben. So steht der Eintrag des Datums und der Uhrzeit in einer Spalte, in der nächsten welcher Button, in der nächsten true oder false als wert (1 und 0) und dahinter die Bezeichnung (gut oder schlecht). Das Ergebnis wird täglich um 00 Uhr von der vorhandenen Spreadsheet Tabelle in eine weitere vorhandene Tabelle kopiert und die Tabelle geleert. So sind alle Ergebnisse in einer Tabelle (Tägliche Trennung) einsehbar und in der neuen Tabelle ist das tägliche Ergebnis vorhanden.
 

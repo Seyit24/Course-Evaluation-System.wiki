@@ -4,4 +4,4 @@ Ein Hackaton steht für die Zusammenarbeit eienr Gruppe/ eines Teams für einen 
 ![grafik](https://user-images.githubusercontent.com/44341107/51900070-a3c20e00-23b4-11e9-94b2-4335706f5c3d.png)
 
 
-Das Ziel ist es somit an diesen Tagen einen Einblick in die Idee, die Umsetzung und das Ergebnis allen Interessenten zu bieten und das Projekt zu diesem Zeitpunkt zu präsentieren. Mit der Präsentation erfolgt auch Abschluss des Projektes.
+Das Ziel ist es somit an diesen Tagen eine Idee zu verfolgen und diese zu entwickeln. Am Ende soll anderen Teilnehmern und Interessenten ein Einblick in die Idee, die Umsetzung und das Ergebnis des Projektes zu diesem Zeitpunkt zu präsentieren. Mit der Präsentation erfolgt auch der Abschluss des Projektes.

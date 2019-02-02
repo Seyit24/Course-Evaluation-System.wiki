@@ -8,7 +8,7 @@ Simon Sturm (M. Sc. Wirtschaftsinformatik an der Hochschule Reutlingen)
 Benni Henn (M. Sc. Wirtschaftsinformatik an der Hochschule Reutlingen)
 - Projektorganisation
 - Umsetzung des Service-Konzeptes
-- Anbindung an Datenbank
+- Datenablage in Spreadsheets und Entwicklung des Dienstes
 
 Ahmed Medzedawi (M. Sc. Services Computing an der Hochschule in Reutlingen)
 - Projektorganisation

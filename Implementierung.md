@@ -14,6 +14,7 @@ Die Dash-Buttons können durch einen Rasperry Pi konfiguriert werden. So wird du
 So werden den Rasberry-Pi die Daten eines Amazon-Dash-Buttons mitgeteilt:
 ![button-code](https://user-images.githubusercontent.com/44341107/52163612-9ffbf780-26e4-11e9-9417-21067df33033.PNG)
 
+Den Code zur Ergebnisverwaltung und Übergabe an Google Spreadsheets finden Sie hier: [Dasher.js](https://github.com/Seyit24/Course-Evaluation-System/blob/master/dasher.js)
 
 Sobald gestartet, wird der Wert in eine Google-Tabelle (Spreadsheet) geschrieben. So steht der Eintrag des Datums und der Uhrzeit in einer Spalte, in der nächsten welcher Button, in der nächsten true oder false als wert (1 und 0) und dahinter die Bezeichnung (gut oder schlecht). Das Ergebnis wird täglich um 00 Uhr von der vorhandenen Spreadsheet Tabelle in eine weitere vorhandene Tabelle kopiert und die Tabelle geleert. So sind alle Ergebnisse in einer Tabelle (Tägliche Trennung) einsehbar und in der neuen Tabelle ist das tägliche Ergebnis vorhanden.
 

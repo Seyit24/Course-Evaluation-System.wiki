@@ -5,8 +5,8 @@ Welcome to the Course-Evaluation-System wiki!
 
 Inhaltsverzeichnis:
 1. [Business Model Design](https://github.com/Seyit24/Course-Evaluation-System/wiki/Business-Model-Design)
-2. [https://github.com/Seyit24/Course-Evaluation-System/wiki/Einleitung](Einleitung)
-
-
-
+2. [Einleitung](https://github.com/Seyit24/Course-Evaluation-System/wiki/Einleitung)
+3. [Hackathon am HHZ](https://github.com/Seyit24/Course-Evaluation-System/wiki/Hackathon-am-HHZ)
+4. [Projektmitglieder und Projektverantwortlichkeiten](https://github.com/Seyit24/Course-Evaluation-System/wiki/Projektmitglieder-und-Projektverantwortlichkeiten)
+5. [Service Entwurf](https://github.com/Seyit24/Course-Evaluation-System/wiki/Service-Entwurf)
 

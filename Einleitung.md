@@ -72,3 +72,6 @@ Auflistung aller Kosten durch Umsetzung des Projetktes (Fix und Variabel)
 
 ### Revenue Streams
 Wie die Erlöse erzielt werden.
+
+
+Zurück zur Startseite [Hier!](https://github.com/Seyit24/Course-Evaluation-System/wiki)

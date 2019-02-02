@@ -23,3 +23,6 @@ Die Dash-Buttons können durch einen Rasperry Pi konfiguriert werden. So wird du
 Sobald gestartet, wird der Wert in eine Google-Tabelle (Spreadsheet) geschrieben. So steht der Eintrag des Datums und der Uhrzeit in einer Spalte, in der nächsten welcher Button, in der nächsten true oder false als wert (1 und 0) und dahinter die Bezeichnung (gut oder schlecht). Das Ergebnis wird täglich um 00 Uhr von der vorhandenen Spreadsheet Tabelle in eine weitere vorhandene Tabelle kopiert und die Tabelle geleert. So sind alle Ergebnisse in einer Tabelle (Tägliche Trennung) einsehbar und in der neuen Tabelle ist das tägliche Ergebnis vorhanden.
 
 Im Spreadsheet wurde zusätzlich Makros eingebunden. Durch einen täglich laufenden Trigger auf den Code, wird von der vorhandenen Tabelle eine Kopie in eine weitere unter diesem Spreadsheet vorhandene Tabelle geschrieben. Durch mehrere "-" wird der Tagesunterschied in der "Backup-Tabelle" gespeichert. Die Haupttabelle in die der Rasperry Pi die Ergebnisse speichert, wird im Anschluss an die Kopie geleert, sodass neue Einträge vom kommenden Tag erfolgen.
+
+
+Zurück zur Startseite [Hier!](https://github.com/Seyit24/Course-Evaluation-System/wiki)

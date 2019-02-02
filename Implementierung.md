@@ -25,4 +25,5 @@ Im Spreadsheet wurde zusätzlich Makros eingebunden. Durch einen täglich laufen
 Das größte Problem ist die unveränderbare Zeiteinstellung bei den Amazon-Dash-Buttons. Es kann nicht eingestellt werden, wie oft in welcher Zeitspanne die Dash-Buttons bedient werden können. Nach jedem Klick wird durch das Verbinden und wieder ausschalten insgesamt 10 Sekunden beansprucht. Somit ist es nur möglich, alle 10 Sekunden den gleichen Button zu betätigen. 
 Einen Umgang dieses Problems haben wir damit erreicht, dass wir an 4 verschiedenen Stellen Gut/Schlecht-Buttons angebracht haben, sodass es sich an der Tür beim Ausgang nicht staut, sondern das einzelne Tischreihen auch die Möglichkeit haben, den Button zu drücken und anschließend rauszulaufen.
 
-Ein weiteres Problem ist das der Rasberry-Pi bei einem Neustart den Dienst für die Ergebnisannahme der Dash-Buttons nicht automatisch startet. Der Dienst ist im Autostart, wird jedoch nicht automatisch gestartet.
+Ein weiteres Problem ist das der Rasberry-Pi bei einem Neustart den Dienst für die Ergebnisannahme der Dash-Buttons nicht automatisch startet. Der Dienst ist im Autostart, wird jedoch nicht automatisch gestartet. So muss der Prozess erneut gestartet werden, kann jedoch direkt nach dem Booten durch folgenden Befehl gestartet werden:
+(Wie wird der Ausgeführt?)

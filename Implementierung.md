@@ -8,7 +8,7 @@ Ziel dieses Projektes ist es, mit Hilfe von IoT-Unterstützung eine Evaluierung 
 
 Durch die Amazon Dash Buttons ist es möglich, durch Knopfdruck eine Information im Bereich des WLAN-Netzwerkes zu versenden. Diese Buttons werden konfiguriert, sodass ein Ergebnis für den Erfolg des Kurses versendet wird. Die gegebene Info wird in die Datenbank geschrieben und kann zur Evaluierung eines Kurses verwendet werden.
 
-Prozess: Die Dash-Buttons werden dazu verwendet, um eine Bewertung abzugeben. So sind immer 2 Dash-Buttons für eine Frage notwendig. Der eine Dash-Button liefert als Wert "True" zurück und der andere als Wert "false" (Ein Prozess zur Verwendung und Fremdentzweckung des eigentlichen Sinnes von Dash-Buttons finden Sie hier: [Dash-Button hacken]).
+Prozess: Die Dash-Buttons werden dazu verwendet, um eine Bewertung abzugeben. So sind immer 2 Dash-Buttons für eine Frage notwendig. Der eine Dash-Button liefert als Wert "True" zurück und der andere als Wert "false" (Ein Prozess zur Verwendung und Fremdentzweckung des eigentlichen Sinnes von Dash-Buttons finden Sie hier: [Dash-Button hacken](https://www.giga.de/unternehmen/amazon/tipps/amazon-dash-button-hack-so-baut-ihr-den-dash-button-um/)).
 
 Die Dash-Buttons können durch einen Rasperry Pi konfiguriert werden. So wird durch einen Rasperry Pi die Verbindung des Dash-Buttons mit dem WLAN verändert, sodass beim Klick nicht die vorhergesehene Funktion erfüllt , sondern der codierte Wert versendet wird (Die Veränderung des Dash-Buttons durch den Rasperry Pi finden Sie hier: [Einsatz Rasperry Pi]).
 So werden den Rasberry-Pi die Daten eines Amazon-Dash-Buttons mitgeteilt:

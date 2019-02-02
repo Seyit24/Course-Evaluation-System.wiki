@@ -20,3 +20,4 @@ Seyit Can (M. Sc. Services Computing an der Hochschule in Reutlingen)
 - Dokumentation der Umsetzung
 - Technische Beschreibung
 
+Zurück zur Startseite [Hier!](https://github.com/Seyit24/Course-Evaluation-System/wiki)

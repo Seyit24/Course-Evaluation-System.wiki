@@ -1,5 +1,3 @@
-# Value Proposition Canvas
-
 In der Modellierung eines Value Proposition Canvas werden 2 unterschiedliche Szenarien betrachtet. Zum einen ist das Customer Segment in dem die Pains, Gains und die Customer Jobs in einer Grafik zusammengestellt. Zum Anderen wird das Value Proposition erstellt, in dem die Pain Relievers, Gain Creators und die Products and Services aufgelistet sind. Sobald das Customer Segment und das Value Proposition erstellt sind, werden die Verbindungen zwischen den einzelenn Szenarien erstellt und versucht, die Pains und Gains durch die Pain Relievers und Gain Creators abzudecken oder zu beheben.
 
 ## Customer Segment

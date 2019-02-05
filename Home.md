@@ -1,4 +1,4 @@
-![](https://www.youtube.com/watch?v=J8XDFgEmmIc&feature=youtu.be)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/J8XDFgEmmIc/0.jpg)](https://www.youtube.com/watch?v=J8XDFgEmmIc&feature=youtu.be)
 
 Welcome to the Course-Evaluation-System wiki!
 

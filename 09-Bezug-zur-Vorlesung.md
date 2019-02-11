@@ -28,4 +28,29 @@ Die Smart Objects, also die Dash-Buttons, werden genutzt um das Feedback der Stu
 
 _Innovation durch IoT_
 
-Im aktuellen Fall wird IoT genutzt um das Feedback der Studenten über einen innovativen Weg zu erfassen. Bei einem großflächigen Einsatz dieser Technologien wären Hochschulen in der Lage lückenlose Bewertungen für jede Vorlesung zu generieren. Dies wiederum kann zu einer Verbesserung der Lehrqualität führen. Es wäre denkbar diese Services noch auszubauen, sodass die Lehrkräfte eine automatische Nachricht mit dem Ergebnis nach jeder Vorlesung auf eine App bekommen. 
+Im aktuellen Fall wird IoT genutzt um das Feedback der Studenten über einen innovativen Weg zu erfassen. Bei einem großflächigen Einsatz dieser Technologien wären Hochschulen in der Lage lückenlose Bewertungen für jede Vorlesung zu generieren. Dies wiederum kann zu einer Verbesserung der Lehrqualität führen. Es wäre denkbar diese Services noch auszubauen, sodass die Lehrkräfte eine automatische Nachricht mit dem Ergebnis nach jeder Vorlesung auf eine App bekommen.
+
+_Das Course Evaluation System als hybrides Produkt_
+
+IoT-System sind in der Regel hybride Konstrukte, die sowohl aus Elementen der realen (physischen) Welt und der digitalen Welt bestehen. Fleisch et al. abstrahieren die Wertschöpfung dieser Produkte in einem Schichtenmodell. Dieses wird in der nachfolgenden Abbildung dargestellt. 
+![](https://github.com/Seyit24/Course-Evaluation-System/blob/master/fleisch.JPG)
+
+Im Folgenden wird das Modell auf unser Produkt angewandt
+
+Schicht 1: 
+Das physische Produkt aus der realen Welt. In unserem Fall sind das die Dash Buttons. Als physische Entität sind diese immer an einen festgelegten Standort (z.B. einen Raum) gebunden. 
+
+Schicht 2: 
+Stellt die Sensorik und den Aktor (Aktuator) dar. Die physische Entität (die Dash Buttons) werden erweitert um einen Mikrocomputer (Raspberry Pi) oder ähnliche antriebstechnische Baueinheiten, die Sensor-Signale erfassen können. In unserem Fall erfasst der Raspberry Pi wenn die einzelnen Dash Buttons gedrückt werden. 
+
+Schicht 3: 
+In dieser Schicht wird die Verbindung mit dem Internet hergestellt. Die Elemente der darunterliegenden Schichten werden nun über und durch das Internet zugreifbar gemacht. 
+
+Schicht 4:
+
+Die Analytics-Schicht: Die Verbindung mit dem Internet hat keinen Selbstzweck. Erst durch die Analyse bzw. Verarbeitung der gesendeten Daten wird ein Mehrwert generiert. Die Analyseschicht findet in unserem Projekt hauptsächlich im Google Spreadsheet statt, in dem die Evaluationsergebnisse gespeichert werden. 
+
+Schicht 5:
+Dies ist die finale Schicht. Hier wird ein digitaler Dienst basierend auf den darunterliegenden Schichten erstellt. In unserem Fall ist der Dienst die Berechnung des Evaluationsergebnisses und die Archivierung vergangener Lehreinheiten. Die Darstellung bzw. Interaktion durch den Nutzer findet dabei über eine komfortable Benutzungsschnittstelle statt: das Google Spreadsheet. Auf den Dienst kann man überall, unabhängig vom Standort, nur durch Authentifizierung mit dem Google-Konto, zugreifen. 
+
+Jede Schicht, für sich allein betrachtet, generiert keinen Mehrwert. Nur durch Kombination (und häufig Bidirektionalität) entsteht ein Mehrwert. Fleisch et al. reduzieren die Logik von IoT-Geschäftsmodellen auf eine einfache Formel: Der Wert einer IoT-Lösung auf Herstellungsseite begründet sich auf der Kombination eines klassischen Produkts, das noch nicht mit dem Internet verbunden war, wird nun angereichert durch Die Schichten 2 und 4 des Modells. Der Kunde erfährt den Mehrwert auf der Schicht 5 durch die Kombination aus dem physischem Produkt und dem nun damit verbundenen zusätzlichen Dienst. 

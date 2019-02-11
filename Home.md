@@ -4,8 +4,6 @@
 
 [![](https://img.youtube.com/vi/J8XDFgEmmIc/0.jpg)](https://www.youtube.com/watch?v=J8XDFgEmmIc&feature=youtu.be)
 
-![](https://raw.githubusercontent.com/Seyit24/Course-Evaluation-System/master/2019-01-29-100753_1824x984_scrot.png)
-
 
 Inhaltsverzeichnis:
 1. [Business Model Design](https://github.com/Seyit24/Course-Evaluation-System/wiki/Business-Model-Design)

@@ -46,9 +46,7 @@ Stellt die Sensorik und den Aktor (Aktuator) dar. Die physische Entität (die Da
 Schicht 3: 
 In dieser Schicht wird die Verbindung mit dem Internet hergestellt. Die Elemente der darunterliegenden Schichten werden nun über und durch das Internet zugreifbar gemacht. 
 
-Schicht 4:
-
-Die Analytics-Schicht: Die Verbindung mit dem Internet hat keinen Selbstzweck. Erst durch die Analyse bzw. Verarbeitung der gesendeten Daten wird ein Mehrwert generiert. Die Analyseschicht findet in unserem Projekt hauptsächlich im Google Spreadsheet statt, in dem die Evaluationsergebnisse gespeichert werden. 
+Schicht 4: Die Analytics-Schicht: Die Verbindung mit dem Internet hat keinen Selbstzweck. Erst durch die Analyse bzw. Verarbeitung der gesendeten Daten wird ein Mehrwert generiert. Die Analyseschicht findet in unserem Projekt hauptsächlich im Google Spreadsheet statt, in dem die Evaluationsergebnisse gespeichert werden. 
 
 Schicht 5:
 Dies ist die finale Schicht. Hier wird ein digitaler Dienst basierend auf den darunterliegenden Schichten erstellt. In unserem Fall ist der Dienst die Berechnung des Evaluationsergebnisses und die Archivierung vergangener Lehreinheiten. Die Darstellung bzw. Interaktion durch den Nutzer findet dabei über eine komfortable Benutzungsschnittstelle statt: das Google Spreadsheet. Auf den Dienst kann man überall, unabhängig vom Standort, nur durch Authentifizierung mit dem Google-Konto, zugreifen. 

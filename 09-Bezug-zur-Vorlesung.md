@@ -11,18 +11,21 @@ Es gibt mehrere Entwurfsprinzipien die bei IoT-Anwendungen eine Rolle spielen. D
 
 ### Ökonomisches Prinzip nach E. Fleisch
 
-_Reduktion von Medienbrüchen_
-Wie schon zuvor erwähnt erfolgt die Reduktion der Medienbrüche erfolgt über die Einbettung der Dash-Buttons in die reale Welt. Diese Daten werden automatisch in das Google Spreadsheet geschrieben. Es kommt also nicht mehr zu einem Wechsel des Mediums wie er zum Beispiel bei der Übertragung von Befragungsergebnissen auf Papier in eine Excel-Tabelle vorhanden wäre. Durch den zusätzlichen Service der Datenarchivierung werden Medienbrüche komplett aus dem Prozess entfernt.
+_Reduktion der Medienbrüche_
+
+Wie schon zuvor erwähnt erfolgt die Reduktion der Medienbrüche über die Einbettung der Dash-Buttons in die reale Welt. Diese Daten werden automatisch in das Google Spreadsheet geschrieben. Es kommt also nicht mehr zu einem Wechsel des Mediums, wie er zum Beispiel bei der Übertragung von Befragungsergebnissen auf Papier in eine Excel-Tabelle vorhanden wäre. Durch den zusätzlichen Service der Datenarchivierung werden Medienbrüche komplett aus dem Prozess entfernt.
 
 _High Resolution Sensing_
+
 In der Vorlesung wurde bereits darauf eingegangen, dass einzelne Sensorereignisse durch die automatisierte Erfassung dieser Sensordaten günstiger erfasst werden können. Deshalb können die Zustände öfter erfasst werden, was allgemein als _Rebound Effekt_ bezeichnet wird. Diesen Effekt kann man auch innerhalb des Course Evaluation Systems erkennen. Durch das Anbringen der Sensoren und deren automatisierte Datenverarbeitung ist es möglich die Meinungen nach jeder Vorlesung mit geringen Kosten abzufragen. Dies steht ganz im Gegensatz zu Umfragen die lediglich einmal pro Semester mit hohem Aufwand durchgeführt werden. Bei den Vorlesungsbewertungen schließen sich somit die Lücken der Informationserfassung und es wird ein wesentlich genaueres Stimmungsbild abgezeichent, als bei halbjährlichen Umfragen.
 
 _IoT Value Driver_
-* Machine to Machine (M2M)
-Durch Machine to Machine Kommunikation können Geräte automatisch Informationen austauschen, ohne menschlichen Eingriff. Innerhalb dieses Projekts geschieht dies auf mehreren Wegen. Zu Beginn handelt es sich um eine indirekte Kommunikation, da die Dash-Buttons nicht den Kontakt zu dem Raspberry Pi suchen. Dieser allerdings fängt deren Signal ab. Danach wird dieses Signal und die dazugehörige MAC-Adresse genutzt um eine direkte Kommunikation mit dem Google Spreadsheet über den Webhooks-Dienst von IFTTT zu starten. In diesem Spreadsheet werden die Daten automatisch gespeichert und nach jedem Tag automatisch archiviert
+* Machine to Machine Communication(M2M)
+Durch Machine to Machine Kommunikation können Geräte automatisch Informationen austauschen, ohne menschlichen Eingriff. Innerhalb dieses Projekts geschieht dies auf mehreren Wegen. Zu Beginn handelt es sich um eine indirekte Kommunikation, da die Dash-Buttons nicht aktiv den Kontakt zu dem Raspberry Pi suchen. Dieser allerdings fängt deren Signal ab. Danach wird das Signal und die dazugehörige MAC-Adresse genutzt um eine direkte Kommunikation mit dem Google Spreadsheet über den Webhooks-Dienst von IFTTT zu starten. In diesem Spreadsheet werden die Daten automatisch gespeichert und nach jedem Tag automatisch archiviert
 
 * Integration mit Nutzern
-Die Smart Objects, also die Dash-Buttons, werden genutzt um das direkte Feedback der Studenten automatisch zu verarbeiten. Dieses Feedback wiederum wirkt sich direkt auf die Vorlesungsqualität aus, wenn der Professor kritikfähig ist. 
+Die Smart Objects, also die Dash-Buttons, werden genutzt um das Feedback der Studenten automatisch zu verarbeiten. Dieses Feedback wiederum wirkt sich direkt auf die Vorlesungsqualität aus, wenn der Professor kritikfähig ist. 
 
 _Innovation durch IoT_
+
 Im aktuellen Fall wird IoT genutzt um das Feedback der Studenten über einen innovativen Weg zu erfassen. Bei einem großflächigen Einsatz dieser Technologien wären Hochschulen in der Lage lückenlose Bewertungen für jede Vorlesung zu generieren. Dies wiederum kann zu einer Verbesserung der Lehrqualität führen. Es wäre denkbar diese Services noch auszubauen, sodass die Lehrkräfte eine automatische Nachricht mit dem Ergebnis nach jeder Vorlesung auf eine App bekommen. 

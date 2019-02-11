@@ -1,4 +1,4 @@
-### Zur Lösung der Problemstellung wurde uns folgende Hardware bereitgestellt: 
+# Zur Lösung der Problemstellung wurde uns folgende Hardware bereitgestellt
 ## Raspberry Pi: 
 Ein Raspberry Pi ist ein kleiner Einplatinen Computer, der als Heimcomputer zum Programmieren oder auch zum Experimentieren verwendet wird. Durch seine geringen Anschaffungskosten und die geringe Stromzufuhr eignet er sich perfekt als Steuereinheit für viele experimentelle Entwicklungsansätze. So sind Programmier- und Hardwarekenntnisse schnell zu erlernen. Die entwickelte Lösung soll letztendlich über den Raspberry Pi laufen. Zur Verfügung steht uns ein Raspberry PI in der Version 3 B+. Auf diesem wurde das häufig verwendete Betriebssystem Raspbian installiert, das auf der Linux-Distribution Debian basiert. Von besonderem Interesse sind für uns die Netzwerkschnittstellen, die der Raspberry bietet. Dies sind bei Modell 3 B+:
 Bluetooth 4.2 BLE (Low Energy)
@@ -18,7 +18,7 @@ Wir haben die Einrichtung mit der Amazon Shopping App für Android durchgeführt
 
 
 
-### Folgende Software wurde zum Erreichen der Lösung verwendet:
+# Folgende Software wurde zum Erreichen der Lösung verwendet:
 ## Google Spreadsheets: 
 Die Ergebnisse werden in einem Google Spreadsheet gespeichert. Dieses ist online mit einem Google-Konto zu verwalten und funktioniert grundsätzlich ähnlich wie eine Excel-Tabelle, mit dem Unterschied dass sämtliche Inhalte in der Cloud gespeichert werden und nicht lokal. So können in einer Matrix die Ergebnisse gespeichert werden. Zudem ist es möglich, über Makros und Code Sheets zu einer definierten Uhrzeit bestimmte Funktionen auszuführen.
 ## IFTTT

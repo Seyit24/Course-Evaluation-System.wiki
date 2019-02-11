@@ -13,8 +13,11 @@ Auf die Hardware der Dash Buttons soll nicht näher eingegangen werden, allerdin
 WLAN: 2.4 GHz 802.11b/g/n von Broadcom
 Bluetooth Low Energy (nur für Einrichtung mit Android-Smartphone)
 Ultraschall (Dash Buttons verfügen über ein Mikrofon, dass die Einrichtung der Dash Buttons mit iOS-Geräten ermöglicht. Warum dieses Vorgehen gewählt werden musste ist unklar. Es wäre möglich, dass iOS nicht die Möglichkeit beim Eingriff in die WLAN-Einstellungen erlaubt, die Amazon für die Konfiguration benötigt. Bei der Einrichtung wird die SSID und das verschlüsselte Passwort mit 19 KHz und Amplitudenumtastung vom Apple-Smartphone an den Dash Button übertragen. Ein Hacker hat sich sogar die Mühe gemacht das Signal und die verwendete Technologie zu entschlüsseln. Für Menschen ist das übertragene Signal nicht hörbar, für Hunde dagegen wahrscheinlich schon.(http://www.blog.jay-greco.com/wp/?p=116)
+![](https://raw.githubusercontent.com/Seyit24/Course-Evaluation-System/master/image6.png)
+![](https://raw.githubusercontent.com/Seyit24/Course-Evaluation-System/master/image15.png)
 
 Wir haben die Einrichtung mit der Amazon Shopping App für Android durchgeführt. Was Amazon nicht beschreibt, ist, dass für eine kurze Zeit ein WLAN-Hotspot erstellt wird, wenn die Android-App in den Konfigurationsmodus versetzt wird. Sobald die Verbindung mit dem Hotspot hergestellt wurde ist der Dash Button kurze Zeit via HTTP über 192.168.0.1 erreichbar. 
+![](https://raw.githubusercontent.com/Seyit24/Course-Evaluation-System/master/image17.png)
 
 
 
@@ -22,4 +25,8 @@ Wir haben die Einrichtung mit der Amazon Shopping App für Android durchgeführt
 ### Google Spreadsheets: 
 Die Ergebnisse werden in einem Google Spreadsheet gespeichert. Dieses ist online mit einem Google-Konto zu verwalten und funktioniert grundsätzlich ähnlich wie eine Excel-Tabelle, mit dem Unterschied dass sämtliche Inhalte in der Cloud gespeichert werden und nicht lokal. So können in einer Matrix die Ergebnisse gespeichert werden. Zudem ist es möglich, über Makros und Code Sheets zu einer definierten Uhrzeit bestimmte Funktionen auszuführen.
 ### IFTTT
-Bei IFTTT (“If This Then That”) handelt es sich um einen Webdienst, mit dem auf einfache Weise bedingte Statements, Applets genannt, erstellt werden können. Ein Applet besteht aus (mehreren) Triggern und Actions. Ein Trigger (z.B. eine Veränderung in einem Online-Dienst wie Twitter) löst eine definierte Aktion aus. IFTTT wurde 2010 gegründet und hat seit der Einführung sehr viele positive Kritiken erfahren. Die gesamte Infrastruktur wird in der folgenden Abbildung dargestellt:
+Bei IFTTT (“If This Then That”) handelt es sich um einen Webdienst, mit dem auf einfache Weise bedingte Statements, Applets genannt, erstellt werden können. Ein Applet besteht aus (mehreren) Triggern und Actions. Ein Trigger (z.B. eine Veränderung in einem Online-Dienst wie Twitter) löst eine definierte Aktion aus. IFTTT wurde 2010 gegründet und hat seit der Einführung sehr viele positive Kritiken erfahren. 
+
+Die gesamte Infrastruktur wird in der folgenden Abbildung dargestellt:
+
+![](https://raw.githubusercontent.com/Seyit24/Course-Evaluation-System/master/image1.png)

@@ -26,7 +26,7 @@ Hier wird der ausgewählte Prozess, in dem der Service umgesetzt wird beschriebe
 ![](https://raw.githubusercontent.com/Seyit24/Course-Evaluation-System/master/image18.png)
 
 ## Value Proposition Canvas
-https://raw.githubusercontent.com/Seyit24/Course-Evaluation-System/master/image5.png
+![](https://raw.githubusercontent.com/Seyit24/Course-Evaluation-System/master/image5.png)
 
 Aus der Gegenüberstellung geht hervor welche Probleme unsere Kunden haben und wie diese behoben werden können. Letztendlich führt dies natürlich auch zu dem Hauptmerkmal unseres Produkts das die Verbesserung ausmacht. Das Course Evaluation System legt den Fokus vor allem auf die Zeitersparnis, den Komfort und auf den reduzierten Aufwand der Auswertung. 
 

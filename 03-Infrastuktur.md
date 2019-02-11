@@ -19,8 +19,6 @@ Ultraschall (Dash Buttons verfügen über ein Mikrofon, dass die Einrichtung der
 Wir haben die Einrichtung mit der Amazon Shopping App für Android durchgeführt. Was Amazon nicht beschreibt, ist, dass für eine kurze Zeit ein WLAN-Hotspot erstellt wird, wenn die Android-App in den Konfigurationsmodus versetzt wird. Sobald die Verbindung mit dem Hotspot hergestellt wurde ist der Dash Button kurze Zeit via HTTP über 192.168.0.1 erreichbar. 
 ![](https://raw.githubusercontent.com/Seyit24/Course-Evaluation-System/master/image17.png)
 
-
-
 ## Folgende Software wurde zum Erreichen der Lösung verwendet:
 ### Google Spreadsheets: 
 Die Ergebnisse werden in einem Google Spreadsheet gespeichert. Dieses ist online mit einem Google-Konto zu verwalten und funktioniert grundsätzlich ähnlich wie eine Excel-Tabelle, mit dem Unterschied dass sämtliche Inhalte in der Cloud gespeichert werden und nicht lokal. So können in einer Matrix die Ergebnisse gespeichert werden. Zudem ist es möglich, über Makros und Code Sheets zu einer definierten Uhrzeit bestimmte Funktionen auszuführen.

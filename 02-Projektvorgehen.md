@@ -1,11 +1,11 @@
-Im folgenden wird das allgemeine Projektvorgehen des Projekts Course-Evaluation-System vorgestellt.
+Im Folgenden wird das allgemeine Vorgehen für die Umsetzung des Course-Evaluation-System vorgestellt.
 ### Phase 1: Vorbereitungsphase
 * Team-Forming
 * Internet-Recherche zu Problemlösungsmöglichkeiten
 * Identifizierung der Interessen der Teammitglieder
 * Zuteilung von Zuständigkeiten
 * Identifizierung der benötigten Hard-und Software
-* Bewertung unterschiedlicher Ansätze der Problemlösung
+* Bewertung der unterschiedlichen Problemlösungsansätze
 ### Phase 2: Umsetzungsphase (Hackathon)
 * Erstellung des MVP: Integration der Hard- und Softwarekomponenten, Integration der Hardware in das Lab
 * Videoerstellung
@@ -14,4 +14,4 @@ Im folgenden wird das allgemeine Projektvorgehen des Projekts Course-Evaluation-
 * Erstellung der Dokumentation
 * Diskussion und Evaluation des Ergebnisses
 
-Kommunikationsmittel in allen Phasen: Skype, Whatsapp und persönliche Treffen
+Kommunikationsmittel in allen Phasen: Skype, WhatsApp und persönliche Treffen

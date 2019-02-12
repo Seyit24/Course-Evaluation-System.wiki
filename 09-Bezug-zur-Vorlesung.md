@@ -7,7 +7,7 @@ Bei der Nutzung des drahtlosen Kommunikation über WLAN kam es auch zu Problemen
 
 Es gibt mehrere Entwurfsprinzipien die bei IoT-Anwendungen eine Rolle spielen. Diese werden in der nachfolgenden Tabelle in Bezug auf das Course Evaluation System betrachtet.
 
-![Tabelle Designprinzipien](https://user-images.githubusercontent.com/44967852/52562964-6b80ed80-2e00-11e9-8708-a4ca53ea41df.png)
+![Tabelle Designprinzipien](https://user-images.githubusercontent.com/44967852/52626523-a7c15600-2eb3-11e9-8ce7-f18caf57fc77.png)
 
 ### Ökonomisches Prinzip nach E. Fleisch
 

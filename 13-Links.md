@@ -1,3 +1,5 @@
+* Link zur MVP-Präsentation: [Präsentation](https://github.com/Seyit24/Course-Evaluation-System/blob/master/IoT_Pr%C3%A4sentation_CourseEvaluationSystem.pptx)
+
 * Link zur Datei config.json (Definition der Button-Events und dem Aufruf der IFTTT-Applets): 
 [config.json](https://github.com/Seyit24/Course-Evaluation-System/blob/master/config.json)
 

@@ -30,7 +30,7 @@ _Innovation durch IoT_
 
 Im aktuellen Fall wird IoT genutzt um das Feedback der Studenten über einen innovativen Weg zu erfassen. Bei einem großflächigen Einsatz dieser Technologien wären Hochschulen in der Lage lückenlose Bewertungen für jede Vorlesung zu generieren. Dies wiederum kann zu einer Verbesserung der Lehrqualität führen. Es wäre denkbar diese Services noch auszubauen, sodass die Lehrkräfte eine automatische Nachricht mit dem Ergebnis nach jeder Vorlesung bekommen.
 
-_Das Course Evaluation System als hybrides Produkt_
+### Das Course Evaluation System als hybrides Produkt
 
 IoT-System sind in der Regel hybride Konstrukte, die sowohl aus Elementen der realen (physischen) Welt und der digitalen Welt bestehen. Fleisch et al. abstrahieren die Wertschöpfung dieser Produkte in einem Schichtenmodell. Dieses wird in der nachfolgenden Abbildung dargestellt. 
 ![](https://github.com/Seyit24/Course-Evaluation-System/blob/master/fleisch.JPG)
